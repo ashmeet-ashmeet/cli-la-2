@@ -1,0 +1,10 @@
+bob_smith@gmail.com
+mike@company.org
+invalidemail.com
+@missingusername.com
+noatsymbol.com
+emma@site
+liam@website.net
+charlie@@gmail.com
+david@domaincom
+no_domain@.com
